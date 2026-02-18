@@ -1,4 +1,4 @@
-aiogram
-qrcode
-pillow
-requests
+aiogram==3.25.0
+qrcode==8.2
+pillow==12.1.1
+requests==2.32.5
